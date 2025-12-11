@@ -107,6 +107,10 @@ android {
     }
 }
 
+// Bundle the Ionicons font files used by react-native-vector-icons
+project.ext.vectoricons = [iconFontNames: ["Ionicons.ttf"]]
+apply from: "../../node_modules/react-native-vector-icons/fonts.gradle"
+
 dependencies {
     // The version of react-native is set by the React Native Gradle Plugin
     implementation("com.facebook.react:react-android")
